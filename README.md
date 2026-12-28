@@ -1,6 +1,6 @@
 # CycleBlast – δοκιμαστική έκδοση (beta)
 
-## [⬇️ Κατέβασε το CycleBlast 1.14 (APK)](https://github.com/CodeGrotesque/CycleBlast_beta-/raw/main/CycleBlast-1.14.apk)
+## [⬇️ Κατέβασε το CycleBlast 1.14 (APK)](https://github.com/CodeGrotesque/CycleBlast_beta/raw/main/CycleBlast-1.14.apk)
 
 Android 6 και νεότερο.
 
